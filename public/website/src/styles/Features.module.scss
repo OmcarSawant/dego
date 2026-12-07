@@ -1,0 +1,76 @@
+@use 'variables' as *;
+
+.features {
+    @include section-padding;
+
+    h2 {
+        text-align: center;
+        font-size: clamp(2rem, 5vw, 3rem);
+        margin-bottom: 60px;
+    }
+
+    .featuresSplit {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+
+        @media (max-width: 900px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .featureCol {
+        h3 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            .badge {
+                font-size: 0.8rem;
+                padding: 4px 12px;
+                background: rgba(59, 130, 246, 0.1);
+                color: $accent-blue;
+                border-radius: 100px;
+                font-weight: 500;
+            }
+        }
+
+        .featureGrid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+
+            @media (max-width: 600px) {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .featureItem {
+            @include glass-effect;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            .icon {
+                color: $accent-blue;
+            }
+
+            h4 {
+                font-size: 1.1rem;
+            }
+
+            p {
+                color: $text-secondary;
+                font-size: 0.9rem;
+                line-height: 1.4;
+            }
+
+            &:hover {
+                background: rgba(255, 255, 255, 0.05);
+            }
+        }
+    }
+}

@@ -1,0 +1,79 @@
+@use 'variables' as *;
+
+.footer {
+    padding: 80px 20px 40px;
+    border-top: 1px solid $glass-border;
+    background: rgba(0, 0, 0, 0.2);
+
+    .footerGrid {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 2fr repeat(3, 1fr);
+        gap: 60px;
+
+        @media (max-width: 900px) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        @media (max-width: 600px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .brand {
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        p {
+            color: $text-secondary;
+            max-width: 300px;
+            line-height: 1.6;
+        }
+    }
+
+    .col {
+        h4 {
+            margin-bottom: 24px;
+            font-size: 1.1rem;
+        }
+
+        ul {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            li a {
+                color: $text-secondary;
+                font-size: 0.95rem;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: white;
+                }
+            }
+        }
+    }
+
+    .bottom {
+        max-width: 1200px;
+        margin: 60px auto 0;
+        padding-top: 40px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: $text-secondary;
+        font-size: 0.9rem;
+
+        @media (max-width: 600px) {
+            flex-direction: column;
+            gap: 20px;
+            text-align: center;
+        }
+    }
+}

@@ -1,0 +1,44 @@
+@use 'variables' as *;
+
+.faq {
+    @include section-padding;
+    max-width: 800px;
+
+    h2 {
+        text-align: center;
+        font-size: clamp(2rem, 5vw, 3rem);
+        margin-bottom: 60px;
+    }
+
+    .faqList {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .faqItem {
+        @include glass-effect;
+        padding: 24px 32px;
+        cursor: pointer;
+        transition: background 0.2s ease;
+
+        &:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .answer {
+            margin-top: 16px;
+            color: $text-secondary;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+    }
+}

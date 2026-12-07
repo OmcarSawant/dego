@@ -1,0 +1,30 @@
+﻿
+> website@0.1.0 lint
+> eslint
+
+
+C:\Users\Lenovo\Desktop\omkar\projects\dego platform\website\server\index.js
+  1:17  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  3:16  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  4:26  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Users\Lenovo\Desktop\omkar\projects\dego platform\website\src\components\AppScreenshots.tsx
+  5:8  warning  'Image' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Lenovo\Desktop\omkar\projects\dego platform\website\src\components\Features.tsx
+  5:55  warning  'Layout' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Lenovo\Desktop\omkar\projects\dego platform\website\src\components\FinalCTA.tsx
+  55:28  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Lenovo\Desktop\omkar\projects\dego platform\website\src\components\Hero.tsx
+  4:47  warning  'Star' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Lenovo\Desktop\omkar\projects\dego platform\website\src\components\Trust.tsx
+  4:16  warning  'ShieldCheck' is defined but never used  @typescript-eslint/no-unused-vars
+  4:29  warning  'Zap' is defined but never used          @typescript-eslint/no-unused-vars
+  4:50  warning  'Eye' is defined but never used          @typescript-eslint/no-unused-vars
+
+Γ£û 11 problems (5 errors, 6 warnings)
+

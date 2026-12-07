@@ -1,0 +1,74 @@
+@use 'variables' as *;
+
+.problem {
+    @include section-padding;
+    text-align: center;
+
+    h2 {
+        font-size: clamp(2rem, 5vw, 3rem);
+        margin-bottom: 20px;
+    }
+
+    p.subtitle {
+        color: $text-secondary;
+        max-width: 700px;
+        margin: 0 auto 60px;
+    }
+
+    .comparisonGrid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .comparisonCard {
+        @include glass-effect;
+        padding: 40px;
+        text-align: left;
+        height: 100%;
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        &.traditional {
+            border-color: rgba(239, 68, 68, 0.2);
+        }
+
+        &.dego {
+            border-color: rgba(59, 130, 246, 0.3);
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(139, 92, 246, 0.05));
+        }
+
+        ul {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            li {
+                display: flex;
+                align-items: flex-start;
+                gap: 12px;
+                color: $text-secondary;
+
+                .icon {
+                    flex-shrink: 0;
+                    margin-top: 4px;
+                }
+
+                strong {
+                    color: white;
+                    display: block;
+                }
+            }
+        }
+    }
+}

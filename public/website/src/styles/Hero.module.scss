@@ -1,0 +1,117 @@
+@use 'variables' as *;
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding-top: 80px;
+
+    .heroBg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: -10%;
+            right: -10%;
+            width: 40%;
+            height: 40%;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+            filter: blur(80px);
+        }
+    }
+
+    h1 {
+        font-size: clamp(2.5rem, 8vw, 4.5rem);
+        font-weight: 800;
+        margin-bottom: 24px;
+        letter-spacing: -0.02em;
+        line-height: 1.1;
+    }
+
+    p {
+        font-size: clamp(1.1rem, 3vw, 1.4rem);
+        color: $text-secondary;
+        max-width: 600px;
+        margin-bottom: 40px;
+        line-height: 1.6;
+    }
+
+    .ctaGroup {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .mockupContainer {
+        margin-top: 80px;
+        width: 100%;
+        max-width: 1000px;
+        padding: 0 20px;
+        perspective: 1000px;
+
+        .mainMockup {
+            @include glass-effect;
+            padding: 10px;
+            border-radius: $radius-xl;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5);
+
+            img {
+                width: 100%;
+                height: auto;
+                border-radius: calc($radius-xl - 10px);
+            }
+        }
+    }
+}
+
+.floatingUI {
+    position: absolute;
+    @include glass-effect;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    z-index: 2;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+    &.dealApproved {
+        top: 20%;
+        left: 10%;
+    }
+
+    &.paymentSecured {
+        bottom: 30%;
+        right: 5%;
+    }
+
+    &.statsVerified {
+        top: 40%;
+        right: 12%;
+    }
+
+    .iconCircle {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: rgba(59, 130, 246, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: $accent-blue;
+    }
+}

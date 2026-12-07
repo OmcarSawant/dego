@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --background: #121212;
+  --foreground: #ffffff;
+  --card: #1a1a1a;
+  --card-foreground: #ffffff;
+  --popover: #1a1a1a;
+  --popover-foreground: #ffffff;
+  --primary: #d4ff00;
+  --primary-foreground: #121212;
+  --secondary: #384625;
+  --secondary-foreground: #ffffff;
+  --muted: #1a1a1a;
+  --muted-foreground: #b2c794;
+  --accent: #d4ff00;
+  --accent-foreground: #121212;
+  --destructive: #ff4444;
+  --destructive-foreground: #ffffff;
+  --border: #384625;
+  --input: #1a1a1a;
+  --ring: #d4ff00;
+  --radius: 0.75rem;
+
+  /* DEGO specific */
+  --chartreuse: #d4ff00;
+  --forest-green: #384625;
+  --muted-sage: #b2c794;
+  --true-dark: #121212;
+  --charcoal: #1a1a1a;
+}
+
+.light {
+  --background: #ffffff;
+  --foreground: #121212;
+  --card: #f8fcf0;
+  --card-foreground: #121212;
+  --popover: #ffffff;
+  --popover-foreground: #121212;
+  --primary: #8ab400;
+  --primary-foreground: #ffffff;
+  --secondary: #f0f7e6;
+  --secondary-foreground: #384625;
+  --muted: #f0f7e6;
+  --muted-foreground: #4a5d2e;
+  --accent: #8ab400;
+  --accent-foreground: #ffffff;
+  --destructive: #df1b1b;
+  --destructive-foreground: #ffffff;
+  --border: #e0ead0;
+  --input: #f8fcf0;
+  --ring: #8ab400;
+
+  --charcoal: #f0f7e6;
+  --true-dark: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  /* Custom DEGO utility colors */
+  --color-chartreuse: var(--chartreuse);
+  --color-forest: var(--forest-green);
+  --color-sage: var(--muted-sage);
+  --color-dark: var(--true-dark);
+  --color-charcoal: var(--charcoal);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-border/20 rounded-full;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary/40;
+  }
+}

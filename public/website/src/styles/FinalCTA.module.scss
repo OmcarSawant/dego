@@ -1,0 +1,74 @@
+@use 'variables' as *;
+
+.finalCta {
+    @include section-padding;
+    text-align: center;
+    position: relative;
+
+    .glassBox {
+        @include glass-effect;
+        padding: 80px 40px;
+        position: relative;
+        overflow: hidden;
+        background: radial-gradient(circle at top right, rgba(139, 92, 246, 0.1), transparent 70%);
+
+        h2 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 24px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: $text-secondary;
+            margin-bottom: 48px;
+        }
+
+        .form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+
+            input,
+            select {
+                width: 100%;
+                padding: 16px 20px;
+                background: rgba(255, 255, 255, 0.05);
+                border: 1px solid $glass-border;
+                border-radius: $radius-lg;
+                color: white;
+                font-family: inherit;
+                font-size: 1rem;
+
+                &:focus {
+                    outline: none;
+                    border-color: $accent-blue;
+                }
+            }
+
+            select {
+                cursor: pointer;
+
+                option {
+                    background: $bg-dark;
+                }
+            }
+
+            .submitBtn {
+                width: 100%;
+                padding: 16px;
+                font-size: 1.1rem;
+            }
+        }
+
+        .successMsg {
+            color: #10b981;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+    }
+}

@@ -1,0 +1,67 @@
+@use 'variables' as *;
+
+.trust {
+    @include section-padding;
+    text-align: center;
+    background: radial-gradient(circle at 50% 100%, rgba(59, 130, 246, 0.05) 0%, transparent 50%);
+
+    h2 {
+        font-size: clamp(2rem, 5vw, 3rem);
+        margin-bottom: 60px;
+    }
+
+    .trustGrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+
+        @media (max-width: 900px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .trustCard {
+        @include glass-effect;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        .iconBox {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            background: rgba(59, 130, 246, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: $accent-blue;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+        }
+
+        p {
+            color: $text-secondary;
+            line-height: 1.5;
+        }
+    }
+
+    .apiBadges {
+        margin-top: 80px;
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        opacity: 0.5;
+        filter: grayscale(1);
+
+        .badge {
+            font-weight: 700;
+            font-size: 1.2rem;
+            letter-spacing: 0.1em;
+        }
+    }
+}

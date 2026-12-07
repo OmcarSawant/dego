@@ -1,0 +1,26 @@
+// Variables for DEGO Branding
+$bg-dark: #0f0f14;
+$bg-card: rgba(255, 255, 255, 0.03);
+$text-primary: #ffffff;
+$text-secondary: #a0a0a0;
+$accent-blue: #3b82f6;
+$accent-purple: #8b5cf6;
+$gradient-primary: linear-gradient(135deg, $accent-blue, $accent-purple);
+$glass-border: rgba(255, 255, 255, 0.1);
+$radius-lg: 16px;
+$radius-xl: 32px;
+
+// Mixins for premium feel
+@mixin glass-effect {
+  background: $bg-card;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid $glass-border;
+  border-radius: $radius-lg;
+}
+
+@mixin section-padding {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}

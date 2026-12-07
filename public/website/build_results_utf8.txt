@@ -1,0 +1,93 @@
+﻿Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 12.6s
+  Running TypeScript ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/4) ...
+node.exe : Error 
+occurred 
+prerendering page 
+"/". Read more: https
+://nextjs.org/docs/me
+ssages/prerender-erro
+r
+At line:1 char:1
++ & "E:\/node.exe" "E
+:\/node_modules/npm/b
+in/npx-cli.js" next 
+build
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (Error o   
+ ccurred ...prere    
+nder-error:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+Error: Invalid 
+supabaseUrl: Must be 
+a valid HTTP or 
+HTTPS URL.
+    at <unknown> (C:\
+Users\Lenovo\Desktop\
+omkar\projects\dego p
+latform\website\.next
+\server\chunks\ssr\_0
+734d457._.js:47:43509
+)
+    at new ci (C:\Use
+rs\Lenovo\Desktop\omk
+ar\projects\dego plat
+form\website\.next\se
+rver\chunks\ssr\_0734
+d457._.js:47:43691)
+    at module 
+evaluation (C:\Users\
+Lenovo\Desktop\omkar\
+projects\dego platfor
+m\website\.next\serve
+r\chunks\ssr\_0734d45
+7._.js:47:48029)
+    at 
+instantiateModule (C:
+\Users\Lenovo\Desktop
+\omkar\projects\dego 
+platform\website\.nex
+t\server\chunks\ssr\[
+turbopack]_runtime.js
+:740:9)
+    at getOrInstantia
+teModuleFromParent (C
+:\Users\Lenovo\Deskto
+p\omkar\projects\dego
+ platform\website\.ne
+xt\server\chunks\ssr\
+[turbopack]_runtime.j
+s:763:12)
+    at Context.common
+JsRequire [as r] (C:\
+Users\Lenovo\Desktop\
+omkar\projects\dego p
+latform\website\.next
+\server\chunks\ssr\[t
+urbopack]_runtime.js:
+249:12) {
+  digest: 
+'2228231793'
+}
+Export encountered 
+an error on /page: 
+/, exiting the build.
+Γ¿» Next.js build 
+worker exited with 
+code: 1 and signal: 
+null

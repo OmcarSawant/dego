@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Environment variables (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Next.js & build outputs
+.next/
+out/
+build/
+dist/
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs & debug output
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Runtime & coverage
+pids/
+*.pid
+*.seed
+*.pid.lock
+coverage/
+.nyc_output/
+
+# Local uploads & temporary/scratch files
+uploads/
+tmp/
+temp/
+*.tmp
+*lint_output*.txt
+final_verification_lint*.txt
+post_detail_lint.txt
+scan-results.txt
+user-scan.txt
+
+# Certificates / keys
+*.pem
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

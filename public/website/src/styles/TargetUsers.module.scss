@@ -1,0 +1,58 @@
+@use 'variables' as *;
+
+.targetUsers {
+    @include section-padding;
+
+    .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+
+        @media (max-width: 900px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .userCard {
+        padding: 60px;
+        border-radius: $radius-xl;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        position: relative;
+        overflow: hidden;
+
+        &.influencer {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), transparent);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+        }
+
+        &.business {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), transparent);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+
+        h3 {
+            font-size: 2.2rem;
+            font-weight: 800;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: $text-secondary;
+            line-height: 1.5;
+        }
+
+        .ctaLink {
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: white;
+
+            &:hover {
+                gap: 12px;
+            }
+        }
+    }
+}

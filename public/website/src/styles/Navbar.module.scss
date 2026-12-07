@@ -1,0 +1,70 @@
+@use 'variables' as *;
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 20px 0;
+    transition: all 0.3s ease;
+
+    &.scrolled {
+        background: rgba(15, 15, 20, 0.8);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid $glass-border;
+        padding: 12px 0;
+    }
+
+    .navContainer {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+        font-weight: 900;
+        letter-spacing: -1px;
+    }
+
+    .links {
+        display: flex;
+        gap: 32px;
+        align-items: center;
+
+        @media (max-width: 768px) {
+            display: none;
+        }
+
+        a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: $text-secondary;
+            transition: color 0.2s ease;
+
+            &:hover {
+                color: white;
+            }
+        }
+    }
+
+    .actions {
+        display: flex;
+        gap: 12px;
+
+        .loginBtn {
+            color: white;
+            font-weight: 600;
+            padding: 8px 16px;
+        }
+
+        .joinBtn {
+            padding: 8px 20px;
+            font-size: 0.9rem;
+        }
+    }
+}
